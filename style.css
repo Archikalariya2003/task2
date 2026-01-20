@@ -1,0 +1,320 @@
+/* ========================================
+   GLOBAL STYLES - CASCADING CSS RULES
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ========================================
+   CONTAINER - OUTER SPACING
+   ======================================== */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+}
+
+/* ========================================
+   HEADER SECTION - TYPOGRAPHY & HIERARCHY
+   ======================================== */
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px 0;
+    border-bottom: 3px solid #007bff;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.tagline {
+    font-size: 1.1em;
+    color: #666;
+    font-style: italic;
+}
+
+/* ========================================
+   PROFILE CARD - BOX MODEL DEMONSTRATION
+   ======================================== */
+
+.profile-section {
+    margin-bottom: 40px;
+}
+
+.profile-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: white;
+    border: 2px solid #764ba2;
+}
+
+.profile-image {
+    margin-bottom: 20px;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.profile-info {
+    margin-bottom: 25px;
+}
+
+.name {
+    font-size: 2em;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.title {
+    font-size: 1.3em;
+    margin-bottom: 5px;
+    opacity: 0.95;
+}
+
+.location {
+    font-size: 1em;
+    opacity: 0.9;
+}
+
+/* ========================================
+   CONTACT BUTTONS - SPACING & STYLING
+   ======================================== */
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.contact-btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.contact-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   SECTION STYLING - CONSISTENT SPACING
+   ======================================== */
+
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-size: 1.8em;
+    color: #007bff;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+/* ========================================
+   ABOUT SECTION - PARAGRAPH STYLING
+   ======================================== */
+
+.about-section {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-left: 4px solid #007bff;
+    border-radius: 5px;
+}
+
+.about-text {
+    font-size: 1.05em;
+    line-height: 1.8;
+    color: #555;
+    margin: 0;
+}
+
+/* ========================================
+   SKILLS SECTION - LIST STYLING
+   ======================================== */
+
+.skills-section {
+    background-color: #f0f8ff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 5px;
+    border-left: 4px solid #28a745;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.skill-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.skill-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.05em;
+}
+
+.skill-level {
+    background-color: #28a745;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+/* ========================================
+   EXPERIENCE SECTION - BOX MODEL SPACING
+   ======================================== */
+
+.experience-section {
+    background-color: #fff3e0;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ffe0b2;
+}
+
+.experience-item {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #ff9800;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.experience-item:last-child {
+    margin-bottom: 0;
+}
+
+.experience-item h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.company {
+    color: #ff9800;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.description {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ========================================
+   FOOTER SECTION - BOTTOM SPACING
+   ======================================== */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #e0e0e0;
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   ======================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    section h2 {
+        font-size: 1.5em;
+    }
+
+    .contact-links {
+        gap: 5px;
+    }
+
+    .skill-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .skill-level {
+        align-self: flex-start;
+    }
+}
+
+/* ========================================
+   VISUALIZATION HELPERS - BOX MODEL DEBUG
+   Optional: Uncomment to visualize spacing
+   ======================================== */
+
+/*
+.profile-card {
+    border: 2px solid red !important;
+}
+
+.profile-card * {
+    border: 1px solid blue !important;
+}
+*/
